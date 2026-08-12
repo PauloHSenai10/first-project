@@ -1,0 +1,1 @@
+This README, it's for learn about git.
