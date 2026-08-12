@@ -8,11 +8,10 @@ formulario.addEventListener('submit', function(event) {
     const senha = document.getElementById('senha').value;
 
     if (usuario === 'admin' && senha === '1234') {
-        mensagem.alert = 'Login bem-sucedido!';
+        alert('Login bem-sucedido!');
        
     } else {
-        mensagem.alert = 'Usuário ou senha incorretos.';
-    
+        alert('Usuário ou senha incorretos.');
     }     
 
 });
